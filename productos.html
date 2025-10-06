@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Productos – Salón de Belleza ACME</title>
+  <link rel="icon" href="images/Logo.ico" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header wrap">
+    <div class="brand">
+      <img class="logo" src="images/Logo.ico" alt="Logo ACME" />
+      <div>
+        <h1 class="site-title">Salón de Belleza ACME</h1>
+        <p class="tagline">Para que salgas radiante</p>
+      </div>
+    </div>
+    <button class="theme-toggle" id="themeToggle" type="button">Modo Claro/Oscuro</button>
+  </header>
+
+  <nav class="site-nav wrap">
+    <div class="bar">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html" aria-current="page">Productos</a></li>
+        <li><a href="spa.html">Spa</a></li>
+        <li><a href="about.html">Sobre nosotros</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="site-main wrap">
+    <section class="section">
+      <article class="card pad">
+        <h2>Productos destacados</h2>
+        <div class="grid grid-3">
+          <div class="product card pad">
+            <img src="images/prod1.jpg" alt="Shampoo nutritivo ACME" />
+            <h3>Shampoo nutritivo</h3>
+            <p class="muted">300 ml — cabello fuerte y brillante.</p>
+            <p class="price">$18.99</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="#">Agregar</a>
+              <button class="btn btn-light share" data-title="Shampoo nutritivo">Compartir</button>
+            </div>
+          </div>
+          <div class="product card pad">
+            <img src="images/prod2.jpg" alt="Acondicionador reparador ACME" />
+            <h3>Acondicionador reparador</h3>
+            <p class="muted">300 ml — suavidad y control del frizz.</p>
+            <p class="price">$19.99</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="#">Agregar</a>
+              <button class="btn btn-light share" data-title="Acondicionador reparador">Compartir</button>
+            </div>
+          </div>
+          <div class="product card pad">
+            <img src="images/prod3.jpg" alt="Mascarilla capilar ACME" />
+            <h3>Mascarilla capilar</h3>
+            <p class="muted">300 ml — nutrición y restauración profunda.</p>
+            <p class="price">$14.99</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="#">Agregar</a>
+              <button class="btn btn-light share" data-title="Mascarilla capilar">Compartir</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2025 Salón de Belleza ACME. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

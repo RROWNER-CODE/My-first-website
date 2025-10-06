@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spa – Salón de Belleza ACME</title>
+  <link rel="icon" href="images/Logo.ico" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header wrap">
+    <div class="brand">
+      <img class="logo" src="images/Logo.ico" alt="Logo ACME" />
+      <div>
+        <h1 class="site-title">Salón de Belleza ACME</h1>
+        <p class="tagline">Para que salgas radiante</p>
+      </div>
+    </div>
+    <button class="theme-toggle" id="themeToggle" type="button">Modo Claro/Oscuro</button>
+  </header>
+
+  <nav class="site-nav wrap">
+    <div class="bar">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="spa.html" aria-current="page">Spa</a></li>
+        <li><a href="about.html">Sobre nosotros</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="site-main wrap">
+    <!-- Hero -->
+    <section class="section">
+      <article class="hero">
+        <img src="images/spa.jpg" alt="Sala de spa con velas" />
+        <div class="hero-content">
+          <div class="pad">
+            <h2>Relájate con nuestros servicios de spa</h2>
+            <p>Masajes, faciales y aromaterapia. Reserva tu momento de calma.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Servicios -->
+    <section class="section">
+      <article class="card pad">
+        <h2>Tratamientos disponibles</h2>
+        <div class="grid grid-3">
+          <div class="card">
+            <img class="card-img-16x9" src="images/blog2.jpg" alt="Masaje relajante" />
+            <div class="pad">
+              <h3>Masaje relajante</h3>
+              <p class="muted">Alivia tensión muscular y reduce el estrés.</p>
+            </div>
+          </div>
+          <div class="card">
+            <img class="card-img-16x9" src="images/blog1.jpg" alt="Tratamiento facial" />
+            <div class="pad">
+              <h3>Facial hidratante</h3>
+              <p class="muted">Piel luminosa con activos nutritivos.</p>
+            </div>
+          </div>
+          <div class="card">
+            <img class="card-img-16x9" src="images/spa.jpg" alt="Aromaterapia" />
+            <div class="pad">
+              <h3>Aromaterapia</h3>
+              <p class="muted">Experiencia sensorial con aceites esenciales.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Reserva -->
+    <section class="section">
+      <article class="card pad">
+        <h2>Reserva tu cita</h2>
+        <form class="form" id="spaForm">
+          <div class="grid grid-3">
+            <label>Nombre completo
+              <input type="text" name="nombre" placeholder="Tu nombre y apellido" required />
+            </label>
+            <label>Fecha
+              <input type="date" name="fecha" required />
+            </label>
+            <label>Hora
+              <input type="time" name="hora" required />
+            </label>
+          </div>
+          <div class="grid grid-3">
+            <label>Teléfono
+              <input type="tel" name="telefono" placeholder="(000) 000-0000" />
+            </label>
+            <label>Tratamiento principal
+              <select name="tratamiento" required>
+                <option value="" disabled selected>Selecciona…</option>
+                <option>Masaje relajante</option>
+                <option>Facial hidratante</option>
+                <option>Aromaterapia</option>
+                <option>Exfoliación corporal</option>
+              </select>
+            </label>
+            <label>Sala
+              <select name="sala">
+                <option>Aromas</option>
+                <option>Zen</option>
+                <option>Garden</option>
+              </select>
+            </label>
+          </div>
+          <fieldset class="mt">
+            <legend>Servicios adicionales (opcional)</legend>
+            <div class="grid grid-3">
+              <label><input type="checkbox" name="extra" value="piedras" /> Piedras calientes</label>
+              <label><input type="checkbox" name="extra" value="reflexologia" /> Reflexología</label>
+              <label><input type="checkbox" name="extra" value="mascarilla" /> Mascarilla facial</label>
+              <label><input type="checkbox" name="extra" value="te" /> Té & snacks</label>
+            </div>
+          </fieldset>
+          <label class="mt">Comentarios
+            <textarea name="comentarios" placeholder="Preferencias, alergias…"></textarea>
+          </label>
+          <div class="actions mt">
+            <button type="submit" class="btn btn-primary">Reservar</button>
+            <button type="reset" class="btn btn-light">Borrar</button>
+          </div>
+          <p class="muted mt">Las reservas se guardan localmente en este dispositivo.</p>
+        </form>
+      </article>
+
+      <article class="card pad">
+        <h3>Próximas reservas</h3>
+        <ul id="reservasLista" class="clean stack muted"></ul>
+        <button id="vaciarReservas" class="btn btn-light mt">Vaciar lista local</button>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2025 Salón de Belleza ACME. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/spa.js"></script>
+</body>
+</html>

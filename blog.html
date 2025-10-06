@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog – Salón de Belleza ACME</title>
+  <link rel="icon" href="images/Logo.ico" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header wrap">
+    <div class="brand">
+      <img class="logo" src="images/Logo.ico" alt="Logo ACME" />
+      <div>
+        <h1 class="site-title">Salón de Belleza ACME</h1>
+        <p class="tagline">Para que salgas radiante</p>
+      </div>
+    </div>
+    <button class="theme-toggle" id="themeToggle" type="button">Modo Claro/Oscuro</button>
+  </header>
+
+  <nav class="site-nav wrap">
+    <div class="bar">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="spa.html">Spa</a></li>
+        <li><a href="about.html">Sobre nosotros</a></li>
+        <li><a href="blog.html" aria-current="page">Blog</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="site-main wrap">
+
+    <section class="section">
+      <article class="card pad">
+        <h2>Opiniones y experiencias de nuestros clientes</h2>
+        <p class="muted">Comparte tips, resultados y recomendaciones. ¡Nos encanta leerte!</p>
+      </article>
+    </section>
+
+    <section class="section">
+      <article class="card pad">
+        <h3>Publicar una opinión</h3>
+        <form class="form" id="blogForm">
+          <div class="grid grid-3">
+            <label>Tu nombre
+              <input type="text" name="autor" placeholder="Nombre o apodo" required />
+            </label>
+            <label>Título
+              <input type="text" name="titulo" placeholder="Ej. Mi experiencia con el facial" required />
+            </label>
+            <label>&nbsp;
+              <button type="submit" class="btn btn-primary" style="margin-top:auto">Publicar</button>
+            </label>
+          </div>
+          <label class="mt">Contenido
+            <textarea name="contenido" placeholder="Escribe tu opinión…" required></textarea>
+          </label>
+          <div class="actions mt">
+            <button type="reset" class="btn btn-light">Borrar</button>
+          </div>
+          <p class="muted mt">Las publicaciones se guardan solo en este dispositivo.</p>
+        </form>
+      </article>
+    </section>
+
+    <section class="section">
+      <article class="card pad">
+        <h3>Últimas publicaciones</h3>
+        <ul id="postsLista" class="clean stack"></ul>
+        <button id="vaciarPosts" class="btn btn-light mt">Vaciar publicaciones locales</button>
+      </article>
+    </section>
+
+    <section class="section grid grid-2">
+      <article class="card"><img class="card-img-16x9" src="images/blog1.jpg" alt="Productos de cuidado capilar"></article>
+      <article class="card"><img class="card-img-16x9" src="images/blog2.jpg" alt="Sala de spa acogedora"></article>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2025 Salón de Belleza ACME. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/blog.js"></script>
+</body>
+</html>

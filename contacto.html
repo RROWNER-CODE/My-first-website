@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto – Salón de Belleza ACME</title>
+  <link rel="icon" href="images/Logo.ico" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header wrap">
+    <div class="brand">
+      <img class="logo" src="images/Logo.ico" alt="Logo ACME" />
+      <div>
+        <h1 class="site-title">Salón de Belleza ACME</h1>
+        <p class="tagline">Para que salgas radiante</p>
+      </div>
+    </div>
+    <button class="theme-toggle" id="themeToggle" type="button">Modo Claro/Oscuro</button>
+  </header>
+
+  <nav class="site-nav wrap">
+    <div class="bar">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="spa.html">Spa</a></li>
+        <li><a href="about.html">Sobre nosotros</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        <li><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="site-main wrap">
+
+    <section class="section">
+      <article class="card">
+        <img class="card-img-16x9" src="images/hero.jpg" alt="Atención en el salón" />
+      </article>
+    </section>
+
+    <section class="section">
+      <article class="card pad">
+        <h2>Escríbenos</h2>
+        <form class="form" onsubmit="event.preventDefault(); alert('¡Mensaje enviado! (demo)'); this.reset();">
+          <div class="grid grid-3">
+            <label>Nombre
+              <input type="text" name="nombre" required />
+            </label>
+            <label>Correo
+              <input type="email" name="email" required />
+            </label>
+            <label>Teléfono
+              <input type="tel" name="tel" />
+            </label>
+          </div>
+          <label class="mt">Mensaje
+            <textarea name="mensaje" required></textarea>
+          </label>
+          <div class="actions mt">
+            <button class="btn btn-primary" type="submit">Enviar</button>
+            <button class="btn btn-light" type="reset">Borrar</button>
+          </div>
+        </form>
+        <p class="muted mt">También estamos en <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>.</p>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2025 Salón de Belleza ACME. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
